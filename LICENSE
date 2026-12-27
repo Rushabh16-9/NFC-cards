@@ -1,0 +1,14 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+TapForge is a unified modified project combining:
+- NFCraft (MIT License) Copyright (c) Yahya Efe Kuruçay
+- EMITT (GPLv3 + Additional Terms) Copyright (C) 2026 StarlightJulie (https://github.com/starlightjulie)
+
+Per the terms of the GNU General Public License v3 (https://www.gnu.org/licenses/gpl-3.0.txt),
+this combined work is distributed under the GNU GPL v3.
+TapForge is an independent modified derivative and is not an official release of EMITT or NFCraft.
