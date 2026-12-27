@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TapForge</string>
+    <string name="widget_label">TapForge Card</string>
+    <string name="widget_description">Quick-launch an automation card or QR code from your home screen</string>
+    <string name="tile_label">TapForge</string>
+    <string name="emulation_description">TapForge Virtual NFC Tag</string>
+    <string name="shortcut_scan">Scan QR / Barcode</string>
+    <string name="shortcut_studio">Card Studio</string>
+    <string name="shortcut_nfc">NFC Lab</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="scan"
+        android:enabled="true"
+        android:icon="@drawable/ic_tapforge_tile"
+        android:shortcutShortLabel="@string/shortcut_scan">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="tapforge://scan"
+            android:targetPackage="com.tapforge.app"
+            android:targetClass="com.tapforge.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="studio"
+        android:enabled="true"
+        android:icon="@drawable/ic_tapforge_tile"
+        android:shortcutShortLabel="@string/shortcut_studio">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="tapforge://create"
+            android:targetPackage="com.tapforge.app"
+            android:targetClass="com.tapforge.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="nfc"
+        android:enabled="true"
+        android:icon="@drawable/ic_tapforge_tile"
+        android:shortcutShortLabel="@string/shortcut_nfc">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="tapforge://nfc"
+            android:targetPackage="com.tapforge.app"
+            android:targetClass="com.tapforge.app.MainActivity" />
+    </shortcut>
+</shortcuts>
